@@ -106,7 +106,7 @@ section h2 {
     width: 240px;
     text-align: center;
     box-shadow: 0 4px 12px rgba(0, 0, 0.06);
-    transition: sransform 0.2s ease, box-shadow 0.2s ease;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .menu-item img {
@@ -127,7 +127,7 @@ form {
     margin: 0 auto;
 }
 
-lebel {
+label {
     display: block;
     margin-bottom: 6px;
     font-size: 14px;
